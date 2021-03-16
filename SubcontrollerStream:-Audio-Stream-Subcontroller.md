@@ -1,4 +1,4 @@
-Due to the way that Godot handles inputs, the default way for handling sound results in sound being on repeat.  So if you have a sound that is intended to only play once, extra work is required.
+> Due to the way that Godot handles inputs, the default way for handling sound results in sound being on repeat.  So if you have a sound that is intended to only play once, extra work is required.
 
 What this subcontroller lets you do is feed it a set of parameters for a sound stream and then it creates a new sound stream to your specifications.  If given parameters that specify only a single play, it will automatically stop the sound and delete the stream once it is finished playing.
 
